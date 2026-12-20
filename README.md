@@ -4,21 +4,37 @@
 
 Tempo is a Chrome extension for adjusting YouTube playback speed from 0.25× to 10×.
 
+**[Download Tempo (ZIP)](https://github.com/silens088/tempo-for-youtube/archive/refs/heads/main.zip)** · [Installation (EN)](#installation) · [Установка (RU)](#установка)
+
 ![Интерфейс Tempo](docs/tempo-preview.png)
+
+## Installation
+
+1. Click **[Download ZIP](https://github.com/silens088/tempo-for-youtube/archive/refs/heads/main.zip)**. Alternatively, open the repository's green **Code** menu and choose **Download ZIP**.
+2. Extract the downloaded ZIP archive to a folder, typically named `tempo-for-youtube-main`. Open the extracted folder and locate `manifest.json` directly inside it. If your archive tool created an extra folder, open the inner folder.
+3. Open Google Chrome on your computer. Type `chrome://extensions/` into the address bar and press Enter.
+4. Turn on **Developer mode** in the top-right corner and click **Load unpacked**.
+5. In the folder picker, select the extracted folder containing `manifest.json` and confirm. Tempo will appear in the list of extensions.
+6. Open Chrome's extensions menu (the puzzle-piece icon) and pin Tempo to the toolbar. Open a YouTube video and click Tempo to change its speed.
+
+Keep the extracted folder on your computer while using Tempo. Chrome runs the extension from that folder.
+
+## Установка
+
+1. Нажмите **[Скачать ZIP-архив Tempo](https://github.com/silens088/tempo-for-youtube/archive/refs/heads/main.zip)**. Также можно воспользоваться зелёной кнопкой **Code** на странице репозитория и выбрать **Download ZIP**.
+2. Распакуйте скачанный ZIP-архив в удобное место на компьютере. Обычно получится папка `tempo-for-youtube-main`. Откройте её и убедитесь, что внутри находится файл `manifest.json`. Если появилась дополнительная вложенная папка, откройте её.
+3. Запустите Google Chrome, введите `chrome://extensions/` в адресную строку и нажмите Enter.
+4. Включите **Режим разработчика** (Developer mode) справа вверху. Нажмите **Загрузить распакованное расширение** (Load unpacked).
+5. В открывшемся окне выберите распакованную папку, в которой лежит `manifest.json`. Подтвердите выбор папки. Tempo появится в списке расширений Chrome.
+6. Откройте меню расширений (значок пазла возле адресной строки) и закрепите Tempo. Откройте видео на YouTube и нажмите на значок Tempo, чтобы изменить скорость.
+
+Храните распакованную папку на компьютере, пока пользуетесь Tempo. Chrome загружает расширение из неё.
 
 ## Совместимость
 
 - Разработано и проверено в настольной версии Google Chrome.
 - Работает только с видеоплеером YouTube на доменах `youtube.com`, `www.youtube.com` и `m.youtube.com`. На других сайтах кнопки управления недоступны.
 - Другие Chromium-браузеры, например Microsoft Edge, могут поддерживать расширения Chrome. Совместимость Tempo с ними пока отдельно не проверялась.
-
-## Установка
-
-1. В Chrome откройте `chrome://extensions/`.
-2. Включите «Режим разработчика» (Developer mode) справа вверху.
-3. Нажмите «Загрузить распакованное расширение» (Load unpacked).
-4. Выберите папку `Tempo`, внутри которой находятся `manifest.json`, `popup.html` и другие файлы.
-5. Откройте меню расширений (значок пазла) возле адресной строки и закрепите Tempo.
 
 ## Использование
 
@@ -48,7 +64,7 @@ Tempo is a Chrome extension for adjusting YouTube playback speed from 0.25× to 
 
 ## Обновление и удаление
 
-После изменения файлов откройте `chrome://extensions/` и нажмите кнопку обновления на карточке Tempo. Удалить расширение также можно с этой страницы.
+Чтобы обновить Tempo, скачайте свежий ZIP-архив и распакуйте его. Скопируйте обновлённые файлы в папку, из которой уже загружено расширение. Откройте `chrome://extensions/` и нажмите кнопку обновления на карточке Tempo. Удалить расширение также можно с этой страницы.
 
 ## Как это работает
 
