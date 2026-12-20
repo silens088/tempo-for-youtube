@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tempo</title>
+    <link rel="stylesheet" href="popup.css">
+    <script type="module" src="popup.js"></script>
+  </head>
+  <body>
+    <main class="popup">
+      <header class="top">
+        <div class="brand">
+          <img src="icons/48.png" width="32" height="32" alt="">
+          <div class="brand-text">
+            <span class="brand-name">Tempo</span>
+            <a class="author-link" href="https://www.linkedin.com/in/vvvelichko/" target="_blank" rel="noopener noreferrer" title="Velichko Labs — LinkedIn" aria-label="Velichko Labs — LinkedIn">Velichko Labs</a>
+          </div>
+        </div>
+        <div class="top-actions">
+          <span class="connection" id="connection" role="status" data-state="loading">
+            <span class="connection-dot" aria-hidden="true"></span>
+            <span id="connection-label">Поиск видео</span>
+          </span>
+          <button type="button" class="language-toggle" id="language-toggle" aria-label="Переключить язык на английский" title="Переключить язык на английский">RU</button>
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Включить светлую тему" title="Включить светлую тему">
+            <span id="theme-icon" aria-hidden="true">☀︎</span>
+          </button>
+        </div>
+      </header>
+
+      <section class="speed-card" aria-label="Текущая скорость" id="speed-card" data-state="loading">
+        <p class="speed-label" id="speed-label">Скорость видео</p>
+        <output class="current-speed" id="current-speed" aria-labelledby="speed-label" aria-live="polite">—</output>
+        <p class="speed-caption" id="speed-caption">Подключаемся к плееру…</p>
+      </section>
+
+      <fieldset class="presets" id="presets" disabled>
+        <legend class="visually-hidden" id="presets-label">Быстрый выбор</legend>
+        <div class="preset-grid">
+          <button class="preset" type="button" data-rate="0.5" aria-pressed="false">0,5×</button>
+          <button class="preset" type="button" data-rate="1" aria-pressed="false">1×</button>
+          <button class="preset" type="button" data-rate="2" aria-pressed="false">2×</button>
+          <button class="preset" type="button" data-rate="3" aria-pressed="false">3×</button>
+          <button class="preset" type="button" data-rate="4" aria-pressed="false">4×</button>
+          <button class="preset" type="button" data-rate="5" aria-pressed="false">5×</button>
+          <button class="preset fast-forward" id="fast-forward" type="button" data-rate="10" aria-pressed="false" aria-label="Включить скорость 10×" title="Включить скорость 10×">
+            <span class="fast-forward-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </fieldset>
+
+      <section class="fine-control" aria-labelledby="slider-label">
+        <div class="fine-heading">
+          <div class="fine-title">
+            <label id="slider-label" for="rate-slider">Точная настройка</label>
+            <output id="slider-value" for="rate-slider" hidden>—</output>
+          </div>
+          <button type="button" class="reset" id="reset" aria-label="Вернуть обычную скорость 1×" title="Вернуть обычную скорость 1×" disabled>
+            <span class="reset-arrow" aria-hidden="true">↺</span>
+            <span id="reset-label">Сброс</span>
+          </button>
+        </div>
+        <div class="fine-adjuster">
+          <button type="button" class="step" id="decrease" aria-label="Уменьшить скорость на 0,05×" title="Уменьшить скорость на 0,05×" disabled>−</button>
+          <div class="slider-wrap">
+            <input id="rate-slider" type="range" min="0.25" max="10" step="0.05" value="1" aria-valuetext="" disabled>
+            <div class="range-labels" aria-hidden="true">
+              <span id="range-min">0,25×</span>
+              <span id="range-max">10×</span>
+            </div>
+          </div>
+          <button type="button" class="step" id="increase" aria-label="Увеличить скорость на 0,05×" title="Увеличить скорость на 0,05×" disabled>+</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
